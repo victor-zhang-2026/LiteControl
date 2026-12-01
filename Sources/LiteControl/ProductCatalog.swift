@@ -26,6 +26,7 @@ struct LiteProduct: Identifiable {
         published("LiteFocus", .application("io.github.victor-zhang-2026.litefocus")),
         published("LiteCal", .application("app.litecal.mac")),
         published("LiteStick", .application("io.github.victor-zhang-2026.litestick")),
+        published("LiteLaser", .application("com.victor.litelaser")),
         post
     ]
 
